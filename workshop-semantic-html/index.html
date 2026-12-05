@@ -56,6 +56,7 @@
         <li>Hiszpania - słońce świeciło cały dzień, głównie przez przednią szybę.</li>
         <li>Szwecja - zachwycające lasy, w których najciekawszą atrakcją był brak zasięgu.</li>
         <li>Polska - tu znam już każdą dziurę w drodze i każdą dziurę w zasięgu.</li>
+        <li><data value="IT">Norwegia</data></li>
       </ul>
     </section>
 
@@ -66,6 +67,10 @@
         <li><a href="#tydzien-w-austrii">Tydzień w Austrii zza kierownicy</a></li>
         <li><a href="#estonia-od-masztu-do-masztu">Estonia od masztu do masztu</a></li>
         <li><a href="#szwecja-bez-zasiegu">Szwecja bez zasięgu</a></li>
+      </ul>
+      <p>Przykładowy wynik dla hasła Oslo</p>
+      <ul>
+        <li>Weekend w <mark>Oslo</mark></li>
       </ul>
       <article id="tydzien-w-austrii">
         <header>
@@ -209,12 +214,19 @@
         <em>bez sprawdzania zasięgu co kilometr</em>.
       </p>
       <ol>
-        <li>Wybrać termin, który nie koliduje ani z pracą, ani ze zjazdami na uczelni.</li>
-        <li>Kupić bilety lotnicze do Oslo.</li>
-        <li>Zarezerwować nocleg z widokiem na fiord.</li>
-        <li>Zaplanować trasę, którą poprowadzi ktoś inny.</li>
-        <li>Spakować się i nie zabrać laptopa służbowego.</li>
+        <ol>
+          <li>Wybór terminu, który nie koliduje ani z pracą, ani ze zjazdami na uczelni – wykonane.</li>
+          <li>Rezerwacja lotu do Oslo – wykonane.</li>
+          <li>Rezerwacja noclegu z widokiem na fiord – wykonane.</li>
+          <li>Zaplanowanie trasy, którą poprowadzi ktoś inny.</li>
+          <li>Pakowanie, oczywiście bez laptopa służbowego.</li>
+        </ol>
       </ol>
+      <p>
+        <label for="postep-podrozy">Postęp przygotowań</label>
+        <progress id="postep-podrozy" value="3" max="5">3 z 5</progress>
+        <span>Ukończono 3 z 5 kroków</span>
+      </p>
       <button type="button" id="otworz-pakowanie">Otwórz listę rzeczy do spakowania</button>
 
       <dialog id="pakowanie" aria-labelledby="tytul-pakowania">
@@ -228,7 +240,7 @@
         <button type="button" id="zamknij-pakowanie">Zamknij</button>
       </dialog>
       <table>
-        <caption>Przykładowy budżet weekendu w Rzymie dla jednej osoby</caption>
+        <caption>Przykładowy budżet weekendu w Oslo dla jednej osoby</caption>
         <thead>
           <tr>
             <th scope="col">Wydatek</th>
@@ -275,6 +287,11 @@
         <p>
           Na rynku w Hallstatt. Następnie przejdź wzdłuż brzegu jeziora
           i zakończ spacer przy słynnym punkcie widokowym na miasteczko i kościół.
+        </p>
+        <p>
+          <label for="trudnosc-spaceru">Trudność spaceru</label>
+          <meter id="trudnosc-spaceru" min="1" max="5" value="2">2 na 5</meter>
+          <span>2 na 5</span>
         </p>
       </details>
 

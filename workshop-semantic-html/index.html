@@ -205,10 +205,17 @@
             </g>
             <g fill="#222" font-family="sans-serif" font-size="17" text-anchor="middle">
               <text x="85" y="135">Opera</text>
-              <text x="300" y="95">Karl Johans gate</text>
+              <text x="300" y="90">Karl Johans gate</text>
               <text x="515" y="135">Pałac Królewski</text>
             </g>
           </svg>
+          <figcaption>Trasa spaceru: Opera → Karl Johans gate → Pałac Królewski.</figcaption>
+        </figure>
+        <figure>
+          <canvas id="trasa-canvas" width="600" height="180" style="max-width: 100%; height: auto" role="img"
+            aria-label="Schemat spaceru po Oslo">
+            Schemat spaceru po Oslo. Kolejność przystanków podano pod rysunkiem.
+          </canvas>
           <figcaption>Trasa spaceru: Opera → Karl Johans gate → Pałac Królewski.</figcaption>
         </figure>
         <embed src="./plan-oslo.pdf" type="application/pdf" width="600" height="500">
@@ -396,6 +403,42 @@
     zamknij.addEventListener('click', () => {
       okno.close();
     });
+  </script>
+  <script>
+    {
+      const canvas = document.getElementById("trasa-canvas");
+      const context = canvas.getContext("2d");
+
+      if (context) {
+        const stops = [
+          { name: "Opera", x: 85, y: 105 },
+          { name: "Karl Johans gate", x: 300, y: 60 },
+          { name: "Pałac Królewski", x: 515, y: 105 },
+        ];
+        const [start, ...remainingStops] = stops;
+
+        context.strokeStyle = "#145a83";
+        context.lineWidth = 5;
+        context.beginPath();
+        context.moveTo(start.x, start.y);
+        for (const stop of remainingStops) {
+          context.lineTo(stop.x, stop.y);
+        }
+        context.stroke();
+
+        context.font = "17px sans-serif";
+        context.textAlign = "center";
+        for (const stop of stops) {
+          context.fillStyle = "#145a83";
+          context.beginPath();
+          context.arc(stop.x, stop.y, 9, 0, 2 * Math.PI);
+          context.fill();
+
+          context.fillStyle = "#222";
+          context.fillText(stop.name, stop.x, stop.y + 30);
+        }
+      }
+    }
   </script>
 </body>
 

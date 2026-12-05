@@ -1,4 +1,8 @@
 body {
     background-color: #d6e6f2;
-  color: #172c37;
+    color: #172c37;
+}
+
+.country-list>li {
+    margin-bottom: 0.5rem;
 }
